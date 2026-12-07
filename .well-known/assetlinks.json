@@ -1,0 +1,13 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.radio4t.app",
+      "sha256_cert_fingerprints": [
+        "B0:03:B2:42:59:D6:8D:5E:92:8A:18:A8:2C:71:8D:62:93:57:3F:21:96:E3:54:C8:1E:0F:61:9F:C8:0C:C0:1A",
+        "3C:53:14:CD:CD:BA:16:22:75:18:6E:E8:CB:1D:E2:EB:CD:C9:91:6F:60:CA:2A:D4:29:A8:2D:07:20:A1:10:A5"
+      ]
+    }
+  }
+]
