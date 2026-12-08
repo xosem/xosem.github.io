@@ -1,12 +1,16 @@
 [
   {
-    "relation": ["delegate_permission/common.handle_all_urls"],
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
     "target": {
       "namespace": "android_app",
       "package_name": "com.radio4t.app",
       "sha256_cert_fingerprints": [
         "B0:03:B2:42:59:D6:8D:5E:92:8A:18:A8:2C:71:8D:62:93:57:3F:21:96:E3:54:C8:1E:0F:61:9F:C8:0C:C0:1A",
-        "3C:53:14:CD:CD:BA:16:22:75:18:6E:E8:CB:1D:E2:EB:CD:C9:91:6F:60:CA:2A:D4:29:A8:2D:07:20:A1:10:A5"
+        "3C:53:14:CD:CD:BA:16:22:75:18:6E:E8:CB:1D:E2:EB:CD:C9:91:6F:60:CA:2A:D4:29:A8:2D:07:20:A1:10:A5",
+        "6D:07:E1:07:9D:EB:75:C0:B9:89:4D:A9:0C:61:85:14:D6:71:9B:A6:34:20:60:61:51:D8:13:04:F8:6B:FE:F7",
+        "BA:E5:9C:F8:7F:83:AE:CB:C3:69:B4:56:6F:C2:E3:D3:49:E6:D4:7B:41:DE:FD:9B:7D:74:68:60:0A:38:DE:0F"
       ]
     }
   }
